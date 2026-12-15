@@ -6,7 +6,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7DF1E&center=true&vCenter=true&width=500&lines=Full-Stack+Web+Developer;Angular+%7C+React+%7C+Node.js+%7C+Go+Expert;Vibecoder+%7C+AI-Powered+Development;Always+learning+new+things!)](https://git.io/typing-svg)
 
-[![committers.top badge](https://user-badge.committers.top/georgia_private/levart.svg)](https://user-badge.committers.top/georgia_private/levart)
 [![wakatime](https://wakatime.com/badge/user/ac305be1-11ec-43d4-9272-47286799d810.svg)](https://wakatime.com/@ac305be1-11ec-43d4-9272-47286799d810)
 ![Profile Views](https://komarev.com/ghpvc/?username=levart&color=blueviolet&style=flat-square)
 
